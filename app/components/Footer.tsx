@@ -95,7 +95,7 @@ export default function Footer() {
                 />
               </div>
             </motion.a>
-            <p className="text-xs 2xl:text-sm min-[137.5rem]:text-base text-slate-400 leading-relaxed lg:pr-6">
+            <p className="text-[13px] 2xl:text-[15px] min-[137.5rem]:text-[17px] text-slate-400 leading-relaxed lg:pr-6">
               <strong>ASH Academy</strong> is a premier career development
               institute providing comprehensive practical training in{" "}
               <strong>HR & Administration Management</strong>,{" "}
@@ -104,7 +104,7 @@ export default function Footer() {
               of 200+ students trained and 100+ placements, we transform learners
               into confident, job-ready professionals.
             </p>
-            <p className="text-xs 2xl:text-sm min-[137.5rem]:text-base text-slate-400 leading-relaxed lg:pr-6">
+            <p className="text-[13px] 2xl:text-[15px] min-[137.5rem]:text-[17px] text-slate-400 leading-relaxed lg:pr-6">
               Our 6-month programme combines <strong>theory</strong>,{" "}
               <strong>practical exercises</strong>, and{" "}
               <strong>workplace-based training</strong> with 100% placement support.
@@ -134,10 +134,10 @@ export default function Footer() {
 
           {/* Links: Program Modules */}
           <div className="sm:col-span-1 lg:col-span-2 space-y-3 2xl:space-y-4">
-            <h4 className="text-sm 2xl:text-base min-[137.5rem]:text-lg font-bold text-white uppercase tracking-wider">
+            <h4 className="text-[15px] 2xl:text-[17px] min-[137.5rem]:text-[19px] font-bold text-white uppercase tracking-wider">
               Programme
             </h4>
-            <ul className="space-y-2 2xl:space-y-2.5 text-xs 2xl:text-sm min-[137.5rem]:text-base text-slate-400">
+            <ul className="space-y-2 2xl:space-y-2.5 text-[13px] 2xl:text-[15px] min-[137.5rem]:text-[17px] text-slate-400">
               {footerData.courseLinks.map((link) => (
                 <li key={link.label}>
                   <Link
@@ -153,10 +153,10 @@ export default function Footer() {
 
           {/* Links: Key Areas */}
           <div className="sm:col-span-1 lg:col-span-2 space-y-3 2xl:space-y-4">
-            <h4 className="text-sm 2xl:text-base min-[137.5rem]:text-lg font-bold text-white uppercase tracking-wider">
+            <h4 className="text-[15px] 2xl:text-[17px] min-[137.5rem]:text-[19px] font-bold text-white uppercase tracking-wider">
               Quick Links
             </h4>
-            <ul className="space-y-2 2xl:space-y-2.5 text-xs 2xl:text-sm min-[137.5rem]:text-base text-slate-400">
+            <ul className="space-y-2 2xl:space-y-2.5 text-[13px] 2xl:text-[15px] min-[137.5rem]:text-[17px] text-slate-400">
               {footerData.communityLinks.map((link) => (
                 <li key={link.label}>
                   <Link
@@ -172,10 +172,10 @@ export default function Footer() {
 
           {/* Contact Details & Campus Hub */}
           <div className="sm:col-span-1 lg:col-span-3 space-y-3 2xl:space-y-4">
-            <h4 className="text-sm 2xl:text-base min-[137.5rem]:text-lg font-bold text-white uppercase tracking-wider">
+            <h4 className="text-[15px] 2xl:text-[17px] min-[137.5rem]:text-[19px] font-bold text-white uppercase tracking-wider">
               Campus & Contact
             </h4>
-            <div className="space-y-2.5 text-xs 2xl:text-sm text-slate-400">
+            <div className="space-y-2.5 text-[13px] 2xl:text-[15px] min-[137.5rem]:text-[17px] text-slate-400">
               <p className="leading-relaxed">
                 <strong className="text-white">Main Campus:</strong>
                 <br />
@@ -209,7 +209,7 @@ export default function Footer() {
         </div>
 
         {/* Bottom Copyright bar */}
-        <div className="pt-6 sm:pt-8 2xl:pt-10 flex flex-col sm:flex-row items-center justify-between text-xs 2xl:text-sm min-[137.5rem]:text-base text-slate-500 gap-4 text-center sm:text-left">
+        <div className="pt-6 sm:pt-8 2xl:pt-10 flex flex-col sm:flex-row items-center justify-between text-[13px] 2xl:text-[15px] min-[137.5rem]:text-[17px] text-slate-500 gap-4 text-center sm:text-left">
           <p>{footerData.copyright}</p>
           <div className="flex items-center space-x-6 2xl:space-x-8">
             {footerData.bottomLinks.map((item) => (
